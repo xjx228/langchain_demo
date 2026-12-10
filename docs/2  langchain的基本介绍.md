@@ -1,6 +1,6 @@
-# 2 LangChain
+#   2.LangChain
 
-## 2.1 LangChain 总体介绍
+##  LangChain 总体介绍
 
 ### 关于 LangChain
 
@@ -21,8 +21,8 @@ flowchart TD
     DS["deepseek"]
     QW["qwen"]
 
-    Java -.->|"可以，但不建议"| JDBC
-    AI -.->|"可以，但不建议"| LC
+    Java -.-> JDBC
+    AI -.-> LC
     JDBC --> MySQL
     JDBC --> Oracle
     JDBC --> DB2
@@ -35,7 +35,7 @@ flowchart TD
 > AI 应用直连各大模型「可以但不建议」，所以中间加了 LangChain。
 > 作用都是**屏蔽底层差异、统一调用方式**。
 >
-> 注：原文该处文字被浮层遮挡，此结论据架构图推得。
+
 
 ### 组成（广义）
 
