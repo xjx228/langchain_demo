@@ -167,7 +167,7 @@ def format_docs(docs: list) -> str:
 # 生成链：context + input → prompt → llm → 纯文本
 answer_chain = PROMPT | llm | StrOutputParser()
 
-
+#主要函数
 def ask(question: str, retriever) -> str:
     """单轮问答：先检索，再让模型基于检索结果作答，最后打印来源。"""
     # 1) 检索：从向量库里找最相关的 4 个知识块
